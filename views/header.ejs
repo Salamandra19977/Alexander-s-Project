@@ -1,0 +1,10 @@
+<header>
+        <h1>RoboOLX</h1>
+        <% if (new Date().getHours() < 15) { %>
+            ранок
+         <% } else if (new Date().getHours() < 18) { %>
+            день
+         <% } else { %>
+            ранок   
+         <% } %>
+    </header>

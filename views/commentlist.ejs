@@ -1,0 +1,19 @@
+<div class="commentlist">
+   <h2>Comment</h2>
+   <% if (comments[0].id == null) { %>
+    <p>No comments yet</p>
+    <% } else { %>
+        <ul>
+            <% comments.forEach((comment) => {%>
+                  <li>
+                      <h1>
+                         Author: <%- comment.author%>
+                      </h1>
+                      <p>
+                         <%= comment.comment %>
+                      </p>
+                  </li>
+                  <% })%>
+        </ul>
+       <% } %> 
+</div>
